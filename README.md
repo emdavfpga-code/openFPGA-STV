@@ -1,47 +1,50 @@
 ![EmDav Sega ST-V](banner.svg)
 
-# EmDav Sega ST-V v0.1.0
+# EmDav Sega ST-V v0.1.1
 
 Open **Arcade Multi > Sega ST-V** for 23 game entries from Sega's Saturn-based arcade board, including Radiant Silvergun, Die Hard Arcade, Guardian Force and Final Fight Revenge.
 
-[**Download the Pocket ZIP**](https://github.com/emdavfpga-code/openFPGA-STV/releases/download/v0.1.0/EmDav-Sega-ST-V-v0.1.0.zip) | [Release notes](https://github.com/emdavfpga-code/openFPGA-STV/releases/tag/v0.1.0)
+[**Download the Pocket ZIP**](https://github.com/emdavfpga-code/openFPGA-STV/releases/download/v0.1.1/EmDav-Sega-ST-V-v0.1.1.zip) | [Release notes](https://github.com/emdavfpga-code/openFPGA-STV/releases/tag/v0.1.1)
 
 This EmDav port builds on [defgenx's Saturn core for Analogue Pocket](https://github.com/defgenx/openfpga-Saturn) and the MiSTer [Saturn core by srg320](https://github.com/MiSTer-devel/Saturn_MiSTer). All 23 entries have been run on Pocket hardware.
 
 ## Install
 
-1. Extract **EmDav-Sega-ST-V-v0.1.0.zip** on your computer. The package contains no game ROMs or BIOS files.
-2. Put your own packed images, their `.stvcfg` mode files and the BIOS images in `Assets/stv/common/`. Use the exact names in the table below. Renaming a MAME ZIP will not convert it. Check sizes and SHA-256 values against [games.json](games.json).
-3. Merge **Assets**, **Cores** and **Platforms** into the microSD root. Keep existing unrelated folders.
-4. Safely eject the card, open **openFPGA** and choose **Arcade Multi > Sega ST-V**. Enable platform grouping on your Pocket to see the category. Select a game you installed.
+1. Extract **EmDav-Sega-ST-V-v0.1.1.zip** on your computer. The package contains no game ROMs or BIOS files.
+2. **Already have packed images?** Put the `.stv`, `.stvcfg` and BIOS files in `Assets/stv/common/` and skip to step 4.
+3. **Starting with game ZIPs?** Put your own MAME archives and `stvbios.zip` in a folder called `roms` inside the extracted package. Keep them zipped. From the extracted directory run `py -3 tools/build_roms.py roms` on Windows or `python3 tools/build_roms.py roms` on macOS or Linux with Python 3.10 or later. The offline builder checks every image and writes the games, their mode files and the BIOS images to `Assets/stv/common/`. Use `--game rsgun` to build only Radiant Silvergun.
+4. Merge **Assets**, **Cores** and **Platforms** into the microSD root. Keep existing unrelated folders.
+5. Safely eject the card, open **openFPGA** and choose **Arcade Multi > Sega ST-V**. Enable platform grouping on your Pocket to see the category. Select a game you installed.
 
 ## Game files
 
-| Game | Pocket image | Mode file | BIOS image |
+| Game | Suggested input | Pocket image | BIOS image |
 |---|---|---|---|
-| Baku Baku Animal | `bakubaku.stv` | `bakubaku.stvcfg` | `stvbios-epr-23603.bin` |
-| Columns 97 | `colmns97.stv` | `colmns97.stvcfg` | `stvbios-epr-17954a-epr-23603.bin` |
-| Cotton Boomerang | `cottonbm.stv` | `cottonbm.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Danchi de Quiz | `danchiq.stv` | `danchiq.stvcfg` | `stvbios-epr-23603.bin` |
-| Die Hard Arcade | `diehard.stv` | `diehard.stvcfg` | `stvbios-epr-17952a.bin` |
-| Dynamite Deka | `dnmtdeka.stv` | `dnmtdeka.stvcfg` | `stvbios-epr-23603.bin` |
-| Ejihon Tantei Jimusyo | `ejihon.stv` | `ejihon.stvcfg` | `stvbios-epr-23603.bin` |
-| Final Arch | `finlarch.stv` | `finlarch.stvcfg` | `stvbios-epr-23603.bin` |
-| Final Fight Revenge (V1.000) | `ffrevng10.stv` | `ffrevng10.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Final Fight Revenge | `ffreveng.stv` | `ffreveng.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Guardian Force | `grdforce.stv` | `grdforce.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Othello Shiyouyo | `othellos.stv` | `othellos.stvcfg` | `stvbios-epr-23603.bin` |
-| Pebble Beach | `pblbeach.stv` | `pblbeach.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Princess Clara Daisakusen | `prikura.stv` | `prikura.stvcfg` | `stvbios-epr-23603.bin` |
-| Puzzle and Action Treasure Hunt | `thunt.stv` | `thunt.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Radiant Silvergun | `rsgun.stv` | `rsgun.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Shanghai The Great Wall | `shanhigw.stv` | `shanhigw.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Shienryu | `shienryu.stv` | `shienryu.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Soukyugurentai | `sokyugrt.stv` | `sokyugrt.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Steep Slope Sliders | `sss.stv` | `sss.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Tecmo World Cup 98 | `twcup98.stv` | `twcup98.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Tecmo World Soccer 98 | `twsoc98.stv` | `twsoc98.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
-| Virtua Fighter Remix | `vfremix.stv` | `vfremix.stvcfg` | `stvbios-epr-17952a-epr-23603.bin` |
+| Baku Baku Animal | `bakubaku.zip` | `bakubaku.stv` | `stvbios-epr-23603.bin` |
+| Columns 97 | `colmns97.zip` | `colmns97.stv` | `stvbios-epr-17954a-epr-23603.bin` |
+| Cotton Boomerang | `cottonbm.zip` | `cottonbm.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Danchi de Quiz | `danchiq.zip` | `danchiq.stv` | `stvbios-epr-23603.bin` |
+| Die Hard Arcade | `diehard.zip` | `diehard.stv` | `stvbios-epr-17952a.bin` |
+| Dynamite Deka | `dnmtdeka.zip`, `diehard.zip` | `dnmtdeka.stv` | `stvbios-epr-23603.bin` |
+| Ejihon Tantei Jimusyo | `ejihon.zip` | `ejihon.stv` | `stvbios-epr-23603.bin` |
+| Final Arch | `finlarch.zip` | `finlarch.stv` | `stvbios-epr-23603.bin` |
+| Final Fight Revenge (V1.000) | `ffrevng10.zip`, `ffreveng.zip` | `ffrevng10.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Final Fight Revenge | `ffreveng.zip` | `ffreveng.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Guardian Force | `grdforce.zip` | `grdforce.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Othello Shiyouyo | `othellos.zip` | `othellos.stv` | `stvbios-epr-23603.bin` |
+| Pebble Beach | `pblbeach.zip` | `pblbeach.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Princess Clara Daisakusen | `prikura.zip` | `prikura.stv` | `stvbios-epr-23603.bin` |
+| Puzzle and Action Treasure Hunt | `thunt.zip` | `thunt.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Radiant Silvergun | `rsgun.zip` | `rsgun.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Shanghai The Great Wall | `shanhigw.zip` | `shanhigw.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Shienryu | `shienryu.zip` | `shienryu.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Soukyugurentai | `sokyugrt.zip` | `sokyugrt.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Steep Slope Sliders | `sss.zip` | `sss.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Tecmo World Cup 98 | `twcup98.zip` | `twcup98.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Tecmo World Soccer 98 | `twsoc98.zip`, `twcup98.zip` | `twsoc98.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+| Virtua Fighter Remix | `vfremix.zip` | `vfremix.stv` | `stvbios-epr-17952a-epr-23603.bin` |
+
+Each game also needs its small `.stvcfg` mode file, which the builder writes. The second archive shown for some games is the parent set, needed when your sets are split. `stvbios.zip` must include `epr-23603.ic8` and, for some games, `epr-17952a.ic8` or `epr-17954a.ic8`. The builder identifies chips by byte count and CRC32. See [games.json](tools/games.json) for chip names, CRCs and the final SHA-256 for each image. Renaming a ZIP to .stv will not work.
 
 ## Controls
 

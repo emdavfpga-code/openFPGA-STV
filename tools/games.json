@@ -1,0 +1,448 @@
+{
+  "games": {
+    "bakubaku": {
+      "title": "Baku Baku Animal",
+      "archive": "bakubaku.zip",
+      "image": "bakubaku.stv",
+      "size": 20971520,
+      "sha256": "f5ed2b2ec06463a38bab892a162b0cb9f7a353371c8154a6fa896cce1e5fb4d3",
+      "mode": "bakubaku.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-23603.bin",
+      "chips": [
+        ["fpr17969.13", 1048576, "bee327e5", 0, "odd"],
+        ["mpr17970.2", 4194304, "bc4d6f91", 4194304, "copy"],
+        ["mpr17971.3", 4194304, "c780a3b3", 8388608, "copy"],
+        ["mpr17972.4", 4194304, "8f29815a", 12582912, "copy"],
+        ["mpr17973.5", 4194304, "5f6e0e8b", 16777216, "copy"]
+      ]
+    },
+    "colmns97": {
+      "title": "Columns 97",
+      "archive": "colmns97.zip",
+      "image": "colmns97.stv",
+      "size": 12582912,
+      "sha256": "78ac04d70c281100e1fda1424a91a51b5550e7fc50743485e3984c130fa4a6d1",
+      "mode": "colmns97.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17954a-epr-23603.bin",
+      "chips": [
+        ["fpr19553.13", 1048576, "d4fb6a5e", 0, "odd"],
+        ["mpr19554.2", 4194304, "5a3ebcac", 4194304, "copy"],
+        ["mpr19555.3", 4194304, "74f6e6b8", 8388608, "copy"]
+      ]
+    },
+    "cottonbm": {
+      "title": "Cotton Boomerang",
+      "archive": "cottonbm.zip",
+      "image": "cottonbm.stv",
+      "size": 28835840,
+      "sha256": "1c2de61e946bfcfb3e3016f84b46b9a9f3c9098ede8b1e53d7ea1a0351a67ada",
+      "mode": "cottonbm.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["mpr21075.7", 2097152, "200b58ba", 2097152, "copy"],
+        ["mpr21070.2", 4194304, "56c0bf1d", 4194304, "copy"],
+        ["mpr21071.3", 4194304, "2bb18df2", 8388608, "copy"],
+        ["mpr21072.4", 4194304, "7c7cb977", 12582912, "copy"],
+        ["mpr21073.5", 4194304, "f2e5a5b7", 16777216, "copy"],
+        ["mpr21074.6", 4194304, "6a7e7a7b", 20971520, "copy"],
+        ["mpr21069.1", 4194304, "6a28e3c5", 25165824, "copy"]
+      ]
+    },
+    "danchiq": {
+      "title": "Danchi de Quiz",
+      "archive": "danchiq.zip",
+      "image": "danchiq.stv",
+      "size": 23068672,
+      "sha256": "def1b16434576d1f67699a7a78493dbececd080f22afe685f4d2433a06d6ac67",
+      "mode": "danchiq.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-23603.bin",
+      "chips": [
+        ["ic22", 2097152, "e216bfc8", 2097152, "copy"],
+        ["ic24", 2097152, "b95aa5ac", 4194304, "copy"],
+        ["ic26", 2097152, "df6ebd48", 6291456, "copy"],
+        ["ic28", 2097152, "cf6a2b76", 8388608, "copy"],
+        ["ic30", 2097152, "0b6a9901", 10485760, "copy"],
+        ["ic32", 2097152, "0b4604f5", 12582912, "copy"],
+        ["ic34", 2097152, "616e20fa", 14680064, "copy"],
+        ["ic36", 2097152, "43474e08", 16777216, "copy"],
+        ["ic23", 2097152, "d080eb71", 18874368, "copy"],
+        ["ic25", 2097152, "9a4109e5", 19922944, "copy"],
+        ["ic25", 2097152, "9a4109e5", 20447232, "copy"],
+        ["ic25", 2097152, "9a4109e5", 20971520, "copy"]
+      ]
+    },
+    "diehard": {
+      "title": "Die Hard Arcade",
+      "archive": "diehard.zip",
+      "image": "diehard.stv",
+      "size": 20971520,
+      "sha256": "64a636af7d876df083a2454d929c5be5f3b953a47aec568f2eba7d79efdd8cb8",
+      "mode": "diehard.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-17952a.bin",
+      "chips": [
+        ["fpr19119.13", 1048576, "de5c4f7c", 0, "odd"],
+        ["mpr19115.2", 4194304, "6fe06a30", 4194304, "copy"],
+        ["mpr19116.3", 4194304, "af9e627b", 8388608, "copy"],
+        ["mpr19117.4", 4194304, "74520ff1", 12582912, "copy"],
+        ["mpr19118.5", 4194304, "2c9702f0", 16777216, "copy"]
+      ]
+    },
+    "dnmtdeka": {
+      "title": "Dynamite Deka",
+      "archive": "dnmtdeka.zip",
+      "image": "dnmtdeka.stv",
+      "size": 20971520,
+      "sha256": "e9b9f295e3b8d216a7cc20b54b3157c92769cbe73969bf18335eff2ffa3adabd",
+      "mode": "dnmtdeka.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-23603.bin",
+      "chips": [
+        ["fpr19114.13", 1048576, "1fd22a5f", 0, "odd"],
+        ["mpr19115.2", 4194304, "6fe06a30", 4194304, "copy"],
+        ["mpr19116.3", 4194304, "af9e627b", 8388608, "copy"],
+        ["mpr19117.4", 4194304, "74520ff1", 12582912, "copy"],
+        ["mpr19118.5", 4194304, "2c9702f0", 16777216, "copy"]
+      ]
+    },
+    "ejihon": {
+      "title": "Ejihon Tantei Jimusyo",
+      "archive": "ejihon.zip",
+      "image": "ejihon.stv",
+      "size": 25165824,
+      "sha256": "181919427621bc8c3a06a14ed1034afbc2bf169b64d22ad4982bfa1d94bb2a4d",
+      "mode": "ejihon.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-23603.bin",
+      "chips": [
+        ["epr18137.13", 524288, "151aa9bc", 0, "odd"],
+        ["epr18137.13", 524288, "151aa9bc", 1048576, "odd"],
+        ["mpr18138.2", 4194304, "f5567049", 4194304, "copy"],
+        ["mpr18139.3", 4194304, "f36b4878", 8388608, "copy"],
+        ["mpr18140.4", 4194304, "228850a0", 12582912, "copy"],
+        ["mpr18141.5", 4194304, "b51eef36", 16777216, "copy"],
+        ["mpr18142.6", 4194304, "cf259541", 20971520, "copy"]
+      ]
+    },
+    "finlarch": {
+      "title": "Final Arch",
+      "archive": "finlarch.zip",
+      "image": "finlarch.stv",
+      "size": 20971520,
+      "sha256": "860d74bfd0f2f14bd507fc85fc7e3199bd5fd883acae5817b02d5b1091f0db70",
+      "mode": "finlarch.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-23603.bin",
+      "chips": [
+        ["finlarch.13", 1048576, "4505fa9e", 0, "odd"],
+        ["mpr18257.2", 4194304, "137fdf55", 4194304, "copy"],
+        ["mpr18258.3", 4194304, "f519c505", 8388608, "copy"],
+        ["mpr18259.4", 4194304, "5cabc775", 12582912, "copy"],
+        ["mpr18260.5", 4194304, "f5b92082", 16777216, "copy"]
+      ]
+    },
+    "ffrevng10": {
+      "title": "Final Fight Revenge (V1.000)",
+      "archive": "ffrevng10.zip",
+      "image": "ffrevng10.stv",
+      "size": 27262976,
+      "sha256": "e415991e2b6da6c9ca59addffc8b3c5b2646535f2eba0748c98b52f9d3b76cc9",
+      "mode": "ffrevng10.stvcfg",
+      "config": "31010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["opr21872.7", 2097152, "32d36fee", 2097152, "copy"],
+        ["mpr21873.2", 4194304, "dac5bd98", 4194304, "copy"],
+        ["mpr21874.3", 4194304, "0a7be2f1", 8388608, "copy"],
+        ["mpr21875.4", 4194304, "ccb75029", 12582912, "copy"],
+        ["mpr21876.5", 4194304, "bb92a7fc", 16777216, "copy"],
+        ["mpr21877.6", 4194304, "c22a4a75", 20971520, "copy"],
+        ["opr21878.1", 2097152, "2ea4a64d", 25165824, "copy"]
+      ]
+    },
+    "ffreveng": {
+      "title": "Final Fight Revenge",
+      "archive": "ffreveng.zip",
+      "image": "ffreveng.stv",
+      "size": 27262976,
+      "sha256": "aab42a89f2feaabd1f7498d51eae9bed229cbe930ce9a6c72bc980703994f246",
+      "mode": "ffreveng.stvcfg",
+      "config": "31010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["ffr110.ic35", 1048576, "3ffea541", 0, "odd"],
+        ["opr21872.7", 2097152, "32d36fee", 2097152, "copy"],
+        ["mpr21873.2", 4194304, "dac5bd98", 4194304, "copy"],
+        ["mpr21874.3", 4194304, "0a7be2f1", 8388608, "copy"],
+        ["mpr21875.4", 4194304, "ccb75029", 12582912, "copy"],
+        ["mpr21876.5", 4194304, "bb92a7fc", 16777216, "copy"],
+        ["mpr21877.6", 4194304, "c22a4a75", 20971520, "copy"],
+        ["opr21878.1", 2097152, "2ea4a64d", 25165824, "copy"]
+      ]
+    },
+    "grdforce": {
+      "title": "Guardian Force",
+      "archive": "grdforce.zip",
+      "image": "grdforce.stv",
+      "size": 25165824,
+      "sha256": "cf93e89cc97b34dbf7df8607954bf37a1e69195095ab94d41fd3f61483cbd726",
+      "mode": "grdforce.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["mpr20844.7", 2097152, "283e7587", 2097152, "copy"],
+        ["mpr20839.2", 4194304, "facd4dd8", 4194304, "copy"],
+        ["mpr20840.3", 4194304, "fe0158e6", 8388608, "copy"],
+        ["mpr20841.4", 4194304, "d87ac873", 12582912, "copy"],
+        ["mpr20842.5", 4194304, "baebc506", 16777216, "copy"],
+        ["mpr20843.6", 4194304, "263e49cc", 20971520, "copy"]
+      ]
+    },
+    "othellos": {
+      "title": "Othello Shiyouyo",
+      "archive": "othellos.zip",
+      "image": "othellos.stv",
+      "size": 20971520,
+      "sha256": "1968524178c5864879c3980de0feeed4283b5c5ab47b4bdd1cea8c0817eeb5e7",
+      "mode": "othellos.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-23603.bin",
+      "chips": [
+        ["mpr20967.7", 2097152, "efc05b97", 2097152, "copy"],
+        ["mpr20963.2", 4194304, "2cc4f141", 4194304, "copy"],
+        ["mpr20964.3", 4194304, "5f5cda94", 8388608, "copy"],
+        ["mpr20965.4", 4194304, "37044f3e", 12582912, "copy"],
+        ["mpr20966.5", 4194304, "b94b83de", 16777216, "copy"]
+      ]
+    },
+    "pblbeach": {
+      "title": "Pebble Beach",
+      "archive": "pblbeach.zip",
+      "image": "pblbeach.stv",
+      "size": 20971520,
+      "sha256": "b2e0dcd3e68c11643340418167b97af562ff248a343cf08b2a4deda109c07115",
+      "mode": "pblbeach.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["epr18852.13", 524288, "d12414ec", 0, "odd"],
+        ["epr18852.13", 524288, "d12414ec", 1048576, "odd"],
+        ["mpr18853.2", 4194304, "b9268c97", 4194304, "copy"],
+        ["mpr18854.3", 4194304, "3113c8bc", 8388608, "copy"],
+        ["mpr18855.4", 4194304, "daf6ad0c", 12582912, "copy"],
+        ["mpr18856.5", 4194304, "214cef24", 16777216, "copy"]
+      ]
+    },
+    "prikura": {
+      "title": "Princess Clara Daisakusen",
+      "archive": "prikura.zip",
+      "image": "prikura.stv",
+      "size": 20971520,
+      "sha256": "7c96b0fa731ac4f4746500c2820285736be1e16600e67bf2648dd6f4ebc3b5af",
+      "mode": "prikura.stvcfg",
+      "config": "00000000",
+      "bios": "stvbios-epr-23603.bin",
+      "chips": [
+        ["mpr19337.7", 2097152, "76f69ff3", 2097152, "copy"],
+        ["mpr19333.2", 4194304, "eb57a6a6", 4194304, "copy"],
+        ["mpr19334.3", 4194304, "c9979981", 8388608, "copy"],
+        ["mpr19335.4", 4194304, "9e000140", 12582912, "copy"],
+        ["mpr19336.5", 4194304, "2363fa4b", 16777216, "copy"]
+      ]
+    },
+    "thunt": {
+      "title": "Puzzle and Action Treasure Hunt",
+      "archive": "thunt.zip",
+      "image": "thunt.stv",
+      "size": 20971520,
+      "sha256": "dbd487a41bd1ef34b990e099b81f2f6382582472a8ed93798ef9aedac007227d",
+      "mode": "thunt.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["th-ic7_1.stv", 524288, "1355cc18", 2097152, "even"],
+        ["th-ic7_2.stv", 524288, "c4e993de", 2097152, "odd"],
+        ["th-e-2.ic2", 4194304, "47315694", 4194304, "copy"],
+        ["th-e-3.ic3", 4194304, "c9290b44", 8388608, "copy"],
+        ["th-e-4.ic4", 4194304, "c672e40b", 12582912, "copy"],
+        ["th-e-5.ic5", 4194304, "3914b805", 16777216, "copy"]
+      ]
+    },
+    "rsgun": {
+      "title": "Radiant Silvergun",
+      "archive": "rsgun.zip",
+      "image": "rsgun.stv",
+      "size": 20971520,
+      "sha256": "ca7bf277fc3fc1d9cf8c8f9cfa0cecd644c1c1b7151202d1dacace9c75975e22",
+      "mode": "rsgun.stvcfg",
+      "config": "41010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["mpr20958.7", 2097152, "cbe5a449", 2097152, "copy"],
+        ["mpr20959.2", 4194304, "a953330b", 4194304, "copy"],
+        ["mpr20960.3", 4194304, "b5ab9053", 8388608, "copy"],
+        ["mpr20961.4", 4194304, "0e06295c", 12582912, "copy"],
+        ["mpr20962.5", 4194304, "f1e6c7fc", 16777216, "copy"]
+      ]
+    },
+    "shanhigw": {
+      "title": "Shanghai The Great Wall",
+      "archive": "shanhigw.zip",
+      "image": "shanhigw.stv",
+      "size": 6291456,
+      "sha256": "340eea436b6f11e7b5741bc26f9b8cfe398716b8b0e690a8bcd636d981c4cdda",
+      "mode": "shanhigw.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["mpr18341.7", 2097152, "cc5e8646", 2097152, "copy"],
+        ["mpr18340.2", 2097152, "8db23212", 4194304, "copy"]
+      ]
+    },
+    "shienryu": {
+      "title": "Shienryu",
+      "archive": "shienryu.zip",
+      "image": "shienryu.stv",
+      "size": 12582912,
+      "sha256": "be3130729e4cca751f5a79b28f245b6491adeee61099f8209e68b5d52d9f60c7",
+      "mode": "shienryu.stvcfg",
+      "config": "00010100",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["mpr19631.7", 2097152, "3a4b1abc", 2097152, "copy"],
+        ["mpr19632.2", 4194304, "985fae46", 4194304, "copy"],
+        ["mpr19633.3", 4194304, "e2f0b037", 8388608, "copy"]
+      ]
+    },
+    "sokyugrt": {
+      "title": "Soukyugurentai",
+      "archive": "sokyugrt.zip",
+      "image": "sokyugrt.stv",
+      "size": 18874368,
+      "sha256": "95bd0a3e5ed7287e0b71270adf8272f7763b1be749af2bad0ed86bd55088c199",
+      "mode": "sokyugrt.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["fpr19188.13", 1048576, "45a27e32", 0, "odd"],
+        ["mpr19189.2", 4194304, "0b202a3e", 4194304, "copy"],
+        ["mpr19190.3", 4194304, "1777ded8", 8388608, "copy"],
+        ["mpr19191.4", 4194304, "ec6eb07b", 12582912, "copy"],
+        ["mpr19192.5", 2097152, "cb544a1e", 16777216, "copy"]
+      ]
+    },
+    "sss": {
+      "title": "Steep Slope Sliders",
+      "archive": "sss.zip",
+      "image": "sss.stv",
+      "size": 25165824,
+      "sha256": "a478fbe27df0cf7f1ff7984bdca84225ac40f1e58471fcb9a533ba8e7905cc74",
+      "mode": "sss.stvcfg",
+      "config": "51010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["epr21488.13", 524288, "71c9def1", 0, "odd"],
+        ["epr21488.13", 524288, "71c9def1", 1048576, "odd"],
+        ["mpr21489.2", 4194304, "4c85152b", 4194304, "copy"],
+        ["mpr21490.3", 4194304, "03da67f8", 8388608, "copy"],
+        ["mpr21491.4", 4194304, "cf7ee784", 12582912, "copy"],
+        ["mpr21492.5", 4194304, "57753894", 16777216, "copy"],
+        ["mpr21493.6", 4194304, "efb2d271", 20971520, "copy"]
+      ]
+    },
+    "twcup98": {
+      "title": "Tecmo World Cup 98",
+      "archive": "twcup98.zip",
+      "image": "twcup98.stv",
+      "size": 20971520,
+      "sha256": "5a0b28aa8ef470c13ee7aea5ca7cd063c550096fb7a66e54429b6b6ea9c7258d",
+      "mode": "twcup98.stvcfg",
+      "config": "61010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["epr20819.24", 1048576, "d930dfc8", 0, "odd"],
+        ["mpr20821.12", 4194304, "2d930d23", 4194304, "copy"],
+        ["mpr20822.13", 4194304, "8b33a5e2", 8388608, "copy"],
+        ["mpr20823.14", 4194304, "6e6d4e95", 12582912, "copy"],
+        ["mpr20824.15", 4194304, "4cf18a25", 16777216, "copy"]
+      ]
+    },
+    "twsoc98": {
+      "title": "Tecmo World Soccer 98",
+      "archive": "twsoc98.zip",
+      "image": "twsoc98.stv",
+      "size": 20971520,
+      "sha256": "e0b1b1cd28190f3dda96d4be7f02139c817f6313b63cc49151f64efbd499e24f",
+      "mode": "twsoc98.stvcfg",
+      "config": "61010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["epr-20820.ic24", 1048576, "b10451f9", 0, "odd"],
+        ["mpr20821.12", 4194304, "2d930d23", 4194304, "copy"],
+        ["mpr20822.13", 4194304, "8b33a5e2", 8388608, "copy"],
+        ["mpr20823.14", 4194304, "6e6d4e95", 12582912, "copy"],
+        ["mpr20824.15", 4194304, "4cf18a25", 16777216, "copy"]
+      ]
+    },
+    "vfremix": {
+      "title": "Virtua Fighter Remix",
+      "archive": "vfremix.zip",
+      "image": "vfremix.stv",
+      "size": 27262976,
+      "sha256": "4dd5c099b1f238e79f0ff487e3712e30601907e8609cb6feeafff7e568c07862",
+      "mode": "vfremix.stvcfg",
+      "config": "00010000",
+      "bios": "stvbios-epr-17952a-epr-23603.bin",
+      "chips": [
+        ["epr17944.13", 524288, "3304c175", 0, "odd"],
+        ["epr17944.13", 524288, "3304c175", 1048576, "odd"],
+        ["mpr17946.2", 4194304, "4cb245f7", 4194304, "copy"],
+        ["mpr17947.3", 4194304, "fef4a9fb", 8388608, "copy"],
+        ["mpr17948.4", 4194304, "3e2b251a", 12582912, "copy"],
+        ["mpr17949.5", 4194304, "b2ecea25", 16777216, "copy"],
+        ["mpr17950.6", 4194304, "5b1f981d", 20971520, "copy"],
+        ["mpr17945.1", 2097152, "03ede188", 25165824, "copy"]
+      ]
+    }
+  },
+  "bios": {
+    "stvbios-epr-17952a-epr-23603.bin": {
+      "archive": "stvbios.zip",
+      "size": 1048576,
+      "sha256": "f0f4c8fc46248792df47f027e90fe2a68dee8041ff11aac1b09b6d9674d0a42d",
+      "chips": [
+        ["epr-17952a.ic8", 524288, "d1be2adf", 0, "swap"],
+        ["epr-23603.ic8", 524288, "f688ae60", 524288, "swap"]
+      ]
+    },
+    "stvbios-epr-17952a.bin": {
+      "archive": "stvbios.zip",
+      "size": 524288,
+      "sha256": "217a7999090cdc1148a9584ce6349aee6c560be686fb39638355f10930490323",
+      "chips": [
+        ["epr-17952a.ic8", 524288, "d1be2adf", 0, "swap"]
+      ]
+    },
+    "stvbios-epr-17954a-epr-23603.bin": {
+      "archive": "stvbios.zip",
+      "size": 1048576,
+      "sha256": "b6b8a76fb3c7807f6f800fe891e57cd0d990d56093823752b2bca3d5190699eb",
+      "chips": [
+        ["epr-17954a.ic8", 524288, "f7722da3", 0, "swap"],
+        ["epr-23603.ic8", 524288, "f688ae60", 524288, "swap"]
+      ]
+    },
+    "stvbios-epr-23603.bin": {
+      "archive": "stvbios.zip",
+      "size": 524288,
+      "sha256": "bdb0dab17b52b21567c0e546f4a02e8ab4f2394645bb4f1bd456df47391c6c94",
+      "chips": [
+        ["epr-23603.ic8", 524288, "f688ae60", 0, "swap"]
+      ]
+    }
+  }
+}

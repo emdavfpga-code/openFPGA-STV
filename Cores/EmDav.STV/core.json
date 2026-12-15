@@ -9,7 +9,7 @@
       "description": "Sega ST-V | 23 game entries | Port by EmDav",
       "author": "EmDav",
       "url": "https://github.com/emdavfpga-code/openFPGA-STV",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "date_release": "2026-12-15"
     },
     "framework": {
