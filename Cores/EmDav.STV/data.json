@@ -1,0 +1,62 @@
+{
+  "data": {
+    "magic": "APF_VER_1",
+    "data_slots": [
+      {
+        "name": "Arcade Game",
+        "id": 0,
+        "required": true,
+        "parameters": "0x113",
+        "extensions": [
+          "json"
+        ],
+        "address": ""
+      },
+      {
+        "name": "ST-V BIOS",
+        "id": 1,
+        "required": true,
+        "parameters": "0x108",
+        "extensions": [
+          "bin"
+        ],
+        "size_maximum": "0x100000",
+        "address": "0x20000000"
+      },
+      {
+        "name": "EEPROM",
+        "id": 3,
+        "required": false,
+        "parameters": "0x6",
+        "nonvolatile": true,
+        "extensions": [
+          "sav"
+        ],
+        "size_maximum": 128,
+        "address": "0xA0000000"
+      },
+      {
+        "name": "Cartridge",
+        "id": 5,
+        "required": true,
+        "parameters": "0x108",
+        "extensions": [
+          "stv"
+        ],
+        "size_maximum": "0x1B80000",
+        "address": "0x70000000"
+      },
+      {
+        "name": "ST-V Mode",
+        "id": 6,
+        "required": true,
+        "parameters": "0x108",
+        "extensions": [
+          "stvcfg"
+        ],
+        "size_maximum": 4,
+        "address": "0x90000000"
+      }
+    ]
+  }
+}

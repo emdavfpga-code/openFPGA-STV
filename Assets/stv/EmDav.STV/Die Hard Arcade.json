@@ -1,0 +1,25 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "memory_writes": [],
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "stvbios-epr-17952a.bin"
+      },
+      {
+        "id": 3,
+        "filename": "diehard.sav"
+      },
+      {
+        "id": 5,
+        "filename": "diehard.stv"
+      },
+      {
+        "id": 6,
+        "filename": "diehard.stvcfg"
+      }
+    ]
+  }
+}

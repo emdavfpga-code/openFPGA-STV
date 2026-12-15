@@ -1,0 +1,36 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "stv"
+      ],
+      "shortname": "STV",
+      "description": "Sega ST-V | 23 game entries | Port by EmDav",
+      "author": "EmDav",
+      "url": "https://github.com/emdavfpga-code/openFPGA-STV",
+      "version": "0.1.0",
+      "date_release": "2026-12-15"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "2.0",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "default",
+        "id": 0,
+        "filename": "bitstream.rbf_r"
+      }
+    ]
+  }
+}

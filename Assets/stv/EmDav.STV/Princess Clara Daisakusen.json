@@ -1,0 +1,25 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "memory_writes": [],
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "stvbios-epr-23603.bin"
+      },
+      {
+        "id": 3,
+        "filename": "prikura.sav"
+      },
+      {
+        "id": 5,
+        "filename": "prikura.stv"
+      },
+      {
+        "id": 6,
+        "filename": "prikura.stvcfg"
+      }
+    ]
+  }
+}

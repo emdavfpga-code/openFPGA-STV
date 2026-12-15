@@ -1,0 +1,206 @@
+{
+  "games": {
+    "bakubaku": {
+      "title": "Baku Baku Animal",
+      "image": "bakubaku.stv",
+      "size": 20971520,
+      "sha256": "f5ed2b2ec06463a38bab892a162b0cb9f7a353371c8154a6fa896cce1e5fb4d3",
+      "mode": "bakubaku.stvcfg",
+      "bios": "stvbios-epr-23603.bin"
+    },
+    "colmns97": {
+      "title": "Columns 97",
+      "image": "colmns97.stv",
+      "size": 12582912,
+      "sha256": "78ac04d70c281100e1fda1424a91a51b5550e7fc50743485e3984c130fa4a6d1",
+      "mode": "colmns97.stvcfg",
+      "bios": "stvbios-epr-17954a-epr-23603.bin"
+    },
+    "cottonbm": {
+      "title": "Cotton Boomerang",
+      "image": "cottonbm.stv",
+      "size": 28835840,
+      "sha256": "1c2de61e946bfcfb3e3016f84b46b9a9f3c9098ede8b1e53d7ea1a0351a67ada",
+      "mode": "cottonbm.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "danchiq": {
+      "title": "Danchi de Quiz",
+      "image": "danchiq.stv",
+      "size": 23068672,
+      "sha256": "def1b16434576d1f67699a7a78493dbececd080f22afe685f4d2433a06d6ac67",
+      "mode": "danchiq.stvcfg",
+      "bios": "stvbios-epr-23603.bin"
+    },
+    "diehard": {
+      "title": "Die Hard Arcade",
+      "image": "diehard.stv",
+      "size": 20971520,
+      "sha256": "64a636af7d876df083a2454d929c5be5f3b953a47aec568f2eba7d79efdd8cb8",
+      "mode": "diehard.stvcfg",
+      "bios": "stvbios-epr-17952a.bin"
+    },
+    "dnmtdeka": {
+      "title": "Dynamite Deka",
+      "image": "dnmtdeka.stv",
+      "size": 20971520,
+      "sha256": "e9b9f295e3b8d216a7cc20b54b3157c92769cbe73969bf18335eff2ffa3adabd",
+      "mode": "dnmtdeka.stvcfg",
+      "bios": "stvbios-epr-23603.bin"
+    },
+    "ejihon": {
+      "title": "Ejihon Tantei Jimusyo",
+      "image": "ejihon.stv",
+      "size": 25165824,
+      "sha256": "181919427621bc8c3a06a14ed1034afbc2bf169b64d22ad4982bfa1d94bb2a4d",
+      "mode": "ejihon.stvcfg",
+      "bios": "stvbios-epr-23603.bin"
+    },
+    "finlarch": {
+      "title": "Final Arch",
+      "image": "finlarch.stv",
+      "size": 20971520,
+      "sha256": "860d74bfd0f2f14bd507fc85fc7e3199bd5fd883acae5817b02d5b1091f0db70",
+      "mode": "finlarch.stvcfg",
+      "bios": "stvbios-epr-23603.bin"
+    },
+    "ffrevng10": {
+      "title": "Final Fight Revenge (V1.000)",
+      "image": "ffrevng10.stv",
+      "size": 27262976,
+      "sha256": "e415991e2b6da6c9ca59addffc8b3c5b2646535f2eba0748c98b52f9d3b76cc9",
+      "mode": "ffrevng10.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "ffreveng": {
+      "title": "Final Fight Revenge",
+      "image": "ffreveng.stv",
+      "size": 27262976,
+      "sha256": "aab42a89f2feaabd1f7498d51eae9bed229cbe930ce9a6c72bc980703994f246",
+      "mode": "ffreveng.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "grdforce": {
+      "title": "Guardian Force",
+      "image": "grdforce.stv",
+      "size": 25165824,
+      "sha256": "cf93e89cc97b34dbf7df8607954bf37a1e69195095ab94d41fd3f61483cbd726",
+      "mode": "grdforce.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "othellos": {
+      "title": "Othello Shiyouyo",
+      "image": "othellos.stv",
+      "size": 20971520,
+      "sha256": "1968524178c5864879c3980de0feeed4283b5c5ab47b4bdd1cea8c0817eeb5e7",
+      "mode": "othellos.stvcfg",
+      "bios": "stvbios-epr-23603.bin"
+    },
+    "pblbeach": {
+      "title": "Pebble Beach",
+      "image": "pblbeach.stv",
+      "size": 20971520,
+      "sha256": "b2e0dcd3e68c11643340418167b97af562ff248a343cf08b2a4deda109c07115",
+      "mode": "pblbeach.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "prikura": {
+      "title": "Princess Clara Daisakusen",
+      "image": "prikura.stv",
+      "size": 20971520,
+      "sha256": "7c96b0fa731ac4f4746500c2820285736be1e16600e67bf2648dd6f4ebc3b5af",
+      "mode": "prikura.stvcfg",
+      "bios": "stvbios-epr-23603.bin"
+    },
+    "thunt": {
+      "title": "Puzzle and Action Treasure Hunt",
+      "image": "thunt.stv",
+      "size": 20971520,
+      "sha256": "dbd487a41bd1ef34b990e099b81f2f6382582472a8ed93798ef9aedac007227d",
+      "mode": "thunt.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "rsgun": {
+      "title": "Radiant Silvergun",
+      "image": "rsgun.stv",
+      "size": 20971520,
+      "sha256": "ca7bf277fc3fc1d9cf8c8f9cfa0cecd644c1c1b7151202d1dacace9c75975e22",
+      "mode": "rsgun.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "shanhigw": {
+      "title": "Shanghai The Great Wall",
+      "image": "shanhigw.stv",
+      "size": 6291456,
+      "sha256": "340eea436b6f11e7b5741bc26f9b8cfe398716b8b0e690a8bcd636d981c4cdda",
+      "mode": "shanhigw.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "shienryu": {
+      "title": "Shienryu",
+      "image": "shienryu.stv",
+      "size": 12582912,
+      "sha256": "be3130729e4cca751f5a79b28f245b6491adeee61099f8209e68b5d52d9f60c7",
+      "mode": "shienryu.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "sokyugrt": {
+      "title": "Soukyugurentai",
+      "image": "sokyugrt.stv",
+      "size": 18874368,
+      "sha256": "95bd0a3e5ed7287e0b71270adf8272f7763b1be749af2bad0ed86bd55088c199",
+      "mode": "sokyugrt.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "sss": {
+      "title": "Steep Slope Sliders",
+      "image": "sss.stv",
+      "size": 25165824,
+      "sha256": "a478fbe27df0cf7f1ff7984bdca84225ac40f1e58471fcb9a533ba8e7905cc74",
+      "mode": "sss.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "twcup98": {
+      "title": "Tecmo World Cup 98",
+      "image": "twcup98.stv",
+      "size": 20971520,
+      "sha256": "5a0b28aa8ef470c13ee7aea5ca7cd063c550096fb7a66e54429b6b6ea9c7258d",
+      "mode": "twcup98.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "twsoc98": {
+      "title": "Tecmo World Soccer 98",
+      "image": "twsoc98.stv",
+      "size": 20971520,
+      "sha256": "e0b1b1cd28190f3dda96d4be7f02139c817f6313b63cc49151f64efbd499e24f",
+      "mode": "twsoc98.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    },
+    "vfremix": {
+      "title": "Virtua Fighter Remix",
+      "image": "vfremix.stv",
+      "size": 27262976,
+      "sha256": "4dd5c099b1f238e79f0ff487e3712e30601907e8609cb6feeafff7e568c07862",
+      "mode": "vfremix.stvcfg",
+      "bios": "stvbios-epr-17952a-epr-23603.bin"
+    }
+  },
+  "bios": {
+    "stvbios-epr-17952a-epr-23603.bin": {
+      "size": 1048576,
+      "sha256": "f0f4c8fc46248792df47f027e90fe2a68dee8041ff11aac1b09b6d9674d0a42d"
+    },
+    "stvbios-epr-17952a.bin": {
+      "size": 524288,
+      "sha256": "217a7999090cdc1148a9584ce6349aee6c560be686fb39638355f10930490323"
+    },
+    "stvbios-epr-17954a-epr-23603.bin": {
+      "size": 1048576,
+      "sha256": "b6b8a76fb3c7807f6f800fe891e57cd0d990d56093823752b2bca3d5190699eb"
+    },
+    "stvbios-epr-23603.bin": {
+      "size": 524288,
+      "sha256": "bdb0dab17b52b21567c0e546f4a02e8ab4f2394645bb4f1bd456df47391c6c94"
+    }
+  }
+}

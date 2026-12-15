@@ -1,0 +1,25 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "memory_writes": [],
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "stvbios-epr-17954a-epr-23603.bin"
+      },
+      {
+        "id": 3,
+        "filename": "colmns97.sav"
+      },
+      {
+        "id": 5,
+        "filename": "colmns97.stv"
+      },
+      {
+        "id": 6,
+        "filename": "colmns97.stvcfg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "memory_writes": [],
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "stvbios-epr-17952a-epr-23603.bin"
+      },
+      {
+        "id": 3,
+        "filename": "rsgun.sav"
+      },
+      {
+        "id": 5,
+        "filename": "rsgun.stv"
+      },
+      {
+        "id": 6,
+        "filename": "rsgun.stvcfg"
+      }
+    ]
+  }
+}
