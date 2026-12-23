@@ -94,3 +94,9 @@ To build from source, run `./Build.ps1` in PowerShell, then `./Package.ps1` to c
 Released bitstream SHA-256
 
 `a920dcf7e62fbcfe87e3e370cf171b8c2fb50cadbc2ef5762a6ab18e77c99f29`
+
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
